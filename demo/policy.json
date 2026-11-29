@@ -1,0 +1,9 @@
+{
+  "environment": "staging",
+  "feature": "invoice_preview",
+  "probes": [
+    { "name": "anonymous", "identity": null, "enabled": false },
+    { "name": "pilot", "identity": "qa-pilot", "enabled": true },
+    { "name": "control", "identity": "qa-control", "enabled": false }
+  ]
+}
